@@ -1,26 +1,26 @@
 #### Creation Kit
 **Quest**
-Quest: ODST (0x00004D78) @ProjectHelljumper.esp
-Quest: ODST_Cheats (0x00004D79) @ProjectHelljumper.esp
-Quest: ODST_Emblems (0x00004D7A) @ProjectHelljumper.esp
+* Quest: ODST (0x00004D78) @ProjectHelljumper.esp
+* Quest: ODST_Cheats (0x00004D79) @ProjectHelljumper.esp
+* Quest: ODST_Emblems (0x00004D7A) @ProjectHelljumper.esp
 
 **Armor**
-Armor_H3_ODST                   (ARMO)
-ma_ODST_H3_Decals               (KYWD - Mod Association)
-ap_ODST_Decal_Symbols           (KYWD - Attach Point)
+* Armor_H3_ODST                   (ARMO)
+* ma_ODST_H3_Decals               (KYWD - Mod Association)
+* ap_ODST_Decal_Symbols           (KYWD - Attach Point)
 
 **Custom000**
-co_mod_ODST_Emblems_Custom001   (COBJ - Armor Workbench)
-mod_ODST_Emblems_Custom000      (OMOD)
-miscmod_mod_ODST_Decals_1Blank  (MISC - Loose Mod)
-ODST_Emblems_Custom000          (MSWP)
+* co_mod_ODST_Emblems_Custom001   (COBJ - Armor Workbench)
+* mod_ODST_Emblems_Custom000      (OMOD)
+* miscmod_mod_ODST_Decals_1Blank  (MISC - Loose Mod)
+* ODST_Emblems_Custom000          (MSWP)
 
 
 **Custom001**
-co_mod_ODST_Emblems_Custom001   (COBJ - Armor Workbench)
-mod_ODST_Emblems_Custom001      (OMOD)
-miscmod_mod_ODST_Decals_1Blank  (MISC - Loose Mod)
-ODST_Emblems_Custom001          (MSWP)
+* co_mod_ODST_Emblems_Custom001   (COBJ - Armor Workbench)
+* mod_ODST_Emblems_Custom001      (OMOD)
+* miscmod_mod_ODST_Decals_1Blank  (MISC - Loose Mod)
+* ODST_Emblems_Custom001          (MSWP)
 
 
 #### Foreground

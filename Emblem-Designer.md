@@ -1,3 +1,5 @@
+Like in most of the Halo games the player can design custom emblems and apply them to their armors.
+
 #### Creation Kit
 **Quest**
 * Quest: ODST (0x00004D78) @ProjectHelljumper.esp

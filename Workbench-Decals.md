@@ -1,0 +1,1 @@
+These are popular emblems which can be applied at the armor workbench. These will be compatible with Xbox.

@@ -1,0 +1,2 @@
+## [Visual Intelligence System, Reconnaissance (VISR)](http://halo.wikia.com/wiki/Visual_Intelligence_System,_Reconnaissance)
+The Visual Intelligence System, Reconnaissance, abbreviated as VISR, is a proprietary integrated data management system incorporated into the helmets of Orbital Drop Shock Troopers.
